@@ -1,0 +1,16 @@
+# dependencies
+/vendor/
+
+# logs
+*.log
+
+# system files
+.DS_Store
+
+# compiled smarty templates
+/templates_c/
+
+# env files
+.env
+
+composer.lock
