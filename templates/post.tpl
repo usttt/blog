@@ -9,8 +9,10 @@
     <p>{$post.content}</p>
 
     <p>{$post.description}</p>
-
+    
     <p>Просмотры: {$post.views}</p>
+
+    <p>{$post.created_at}</p>
 
 </div>
 

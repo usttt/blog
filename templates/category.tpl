@@ -11,6 +11,7 @@
     <img src="/img/{$post.image}" width="200"/>
     <h3>{$post.title}</h3>
     <p>{$post.description}</p>
+    <p>{$post.created_at}</p>
     <a class="btn" href="/post/{$post.id}">Читать</a>
 </div>
 
